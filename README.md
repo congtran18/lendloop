@@ -1,6 +1,11 @@
 # LendLoop
 
-**Borrow what you need. Lend what you don’t.**
+[![CI](https://github.com/congtran18/lendloop/actions/workflows/ci.yml/badge.svg)](https://github.com/congtran18/lendloop/actions/workflows/ci.yml)
+[![Coverage](https://img.shields.io/badge/coverage-100%25_core-14532d)](vitest.config.mts)
+[![License: MIT](https://img.shields.io/badge/License-MIT-stone.svg)](LICENSE)
+
+**Borrow what you need. Lend what you don’t.**  
+Live Demo: [lendloop-tau.vercel.app](https://lendloop-tau.vercel.app)
 
 LendLoop is a neighborhood tool-lending board built with Next.js (App Router), TypeScript, Clerk, Convex, and self-hosted n8n workflows.
 

@@ -14,9 +14,24 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_APP_URL || "https://lendloop-tau.vercel.app",
+  ),
   title: "LendLoop — Borrow what you need. Lend what you don’t.",
   description:
     "A neighborhood tool-lending board with role-based access control and automated reminders.",
+  openGraph: {
+    title: "LendLoop — Neighborhood Tool-Lending Board",
+    description:
+      "Borrow what you need. Lend what you don’t. Built with Next.js, Convex, Clerk, and HMAC-signed n8n webhooks.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "LendLoop — Neighborhood Tool-Lending Board",
+    description:
+      "A neighborhood tool-lending board with role-based access control and automated reminders.",
+  },
 };
 
 export default function RootLayout({
